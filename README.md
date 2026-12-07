@@ -6,6 +6,12 @@ A collection of funny, cute and creative custom desktop icons for Windows.
 
 A collection of 18 custom desktop icons. Click the image or ICO Download to get the Windows icon. PNG Preview opens the PNG image.
 
+## 🔎 Keywords
+
+Free Windows icons, custom desktop icons, funny Windows icons,
+cute desktop icons, gaming icons, ICO icon pack, PNG icons,
+Windows folder icons, desktop customization, custom app icons.
+
 <table>
 <tr>
 <td align="center"><b>ASUS Folder 🐱</b><br><a href="asus_folder_icon/asus_folder_cat.ico"><img src="asus_folder_icon/asus_folder_cat.png" width="120"></a><br><a href="asus_folder_icon/asus_folder_cat.ico">ICO Download</a> · <a href="asus_folder_icon/asus_folder_cat.png">PNG Preview</a></td>
